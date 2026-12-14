@@ -1,0 +1,1 @@
+# docs-MEMBERSHIP_PAYMENTS.md
